@@ -1,0 +1,107 @@
+@import url(https://fonts.googleapis.com/css?family=Open+Sans);
+body {
+	background: rgba(54,133,199,1);
+	color: #111;
+	margin: 0;
+	font-family: 'Open Sans', sans-serif;
+	font-size: 14px;
+	line-height: 18px;
+	min-width: 600px;
+}
+/* Posicao dos conteudos que estao dentro do Banner..... */
+h5{
+	margin-left: 540px;
+	margin-top: 70px;
+	font-size: 40px;
+}
+/* Agrupa elementos em uma seção ou bloco específico */
+#wrapper {
+	background: #fff;
+	border: none;
+	padding: 10px;
+	margin: 1% auto;
+	width: 90%;
+}
+/* Define a distancia entre o content e o banner  */
+#container {
+	padding: 0;
+    border-radius: 10px;
+    margin: 10px;
+}
+#banner {
+	position: relative;
+	padding: 10px;
+	height: 175px;
+	border: 0px;
+	color: #fff;
+	background: linear-gradient(135deg, rgba(54,133,199,1) 0%, rgba(27,78,141,1) 33%, rgba(27,78,141,1) 66%, rgba(54,133,199,1) 100%);
+}
+/*Define a zona de clique */
+ul#topnav {
+	list-style-type: none;
+	margin: 0 0 0 1%;
+	display: table;
+	padding: 0;
+	overflow: hidden;
+	width: 60%;
+	position: absolute;
+	bottom: 0;
+}
+/*Coloca as caixas do menu na horizontal*/
+ul#topnav li {
+	display: table-cell;
+	text-align: center;
+}
+/*Tamanho das caixas */
+ul#topnav li a {
+	background: #333;
+	color: #fff;
+	border: none;
+	display: block;
+	margin-right: 5px;
+	padding: 5px 0px;
+	text-decoration: none;
+	font-size: 12px;
+}
+/*Cor de imagem quando ficamos na pagina e quando saimos*/
+ul#topnav li a.active,
+ul#topnav li a.active:hover {
+	background: #fff;
+	color: #333;
+}
+
+ul#topnav li a:hover {
+	background: rgb(255, 255, 255);
+	color: #111;
+}
+/*Imagem das smas*/
+#imagemsmas {
+	position: absolute;
+	margin-top: -130px;	
+    margin-left: 13px;
+}
+/*Imagem das logo tele*/
+#imagemlogo {
+	position: absolute;
+	margin-top: -100px;
+    margin-left: 345px;	
+}
+#content {
+	overflow: hidden;
+    /*border: 10px solid inherit;*/
+    border-radius: 10px;
+    box-shadow: 0px 0px 8px 6px #717171;
+	text-align: left;
+	/*padding-bottom: 47;*/
+	margin-right: -9px;
+	margin-left: -8px;
+}
+#footer {
+	text-align: center;
+    height: 20px;
+    border: 0px;
+    color: #fff;
+    font-size: 12px;
+	background: linear-gradient(135deg, rgba(54,133,199,1) 0%, rgba(27,78,141,1) 33%, rgba(27,78,141,1) 66%, rgba(54,133,199,1) 100%);
+}
+
